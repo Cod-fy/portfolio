@@ -53,6 +53,11 @@ export const DATA = {
       logoUrl: "", start: "December 2025", end: "Present",
       description: "Payment integrations, an academy management system, contracting-company ERP features, client websites with private CRM dashboards and a Next.js store frontend.",
     },
+    {
+      company: "Techno-media and Freelance", href: "#work", badges: [], location: "Egypt", title: "Frontend Developer",
+      logoUrl: "", start: "March 2024", end: "July 2025",
+      description: "Responsive React and Next.js interfaces for company, store and content websites.",
+    },
   ],
   education: [
     { school: "Higher Institute of Engineering and Technology, El Minya", href: "#education", degree: "Bachelor of Engineering (Graduated)", logoUrl: "", start: "2021", end: "2026" },
