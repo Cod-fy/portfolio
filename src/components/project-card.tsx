@@ -15,6 +15,7 @@ interface Props {
   tags: readonly string[];
   link?: string;
   art: ProjectArtName;
+  image?: string;
   links?: readonly {
     icon: React.ReactNode;
     type: string;
@@ -31,9 +32,17 @@ export function ProjectCard({
   tags,
   link,
   art,
+  image,
   links,
   className,
 }: Props) {
+  const media = image ? (
+    // Plain img: the static export has no image optimiser.
+    <img src={image} alt={`${title} home page`} loading="lazy" className="aspect-[16/10] w-full object-cover object-top" />
+  ) : (
+    <ProjectArt name={art} />
+  );
+
   return (
     <div
       className={cn(
@@ -44,10 +53,10 @@ export function ProjectCard({
       <div className="relative shrink-0">
         {href ? (
           <Link href={href} target="_blank" rel="noopener noreferrer" className="block" tabIndex={-1} aria-hidden>
-            <ProjectArt name={art} />
+            {media}
           </Link>
         ) : (
-          <ProjectArt name={art} />
+          media
         )}
         {links && links.length > 0 && (
           <div className="absolute top-2 right-2 flex flex-wrap gap-2">

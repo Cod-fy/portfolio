@@ -1,3 +1,7 @@
+import me from "../../public/me.png";
+import muhbaraShot from "../../public/projects/muhbara.jpg";
+import ieltsShot from "../../public/projects/ielts.jpg";
+import fluencyShot from "../../public/projects/fluency.jpg";
 import { Icons } from "@/components/icons";
 import { HomeIcon } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
@@ -16,7 +20,7 @@ export const DATA = {
     "Junior Full-Stack Developer, building web applications since March 2024. CRM, ERP, booking and e-commerce with Laravel, React and TypeScript.",
   summary:
     "I turn business workflows into web applications that teams use every day. My work covers admin dashboards, lead management, multi-country storefronts and payment integrations (Tabby, Tamara, Geidea, MyFatoorah). I take a feature through the whole life cycle: requirements, data and interface design, tested increments, deployment and follow-up fixes.",
-  avatarUrl: "",
+  avatarUrl: me.src,
   skillGroups: [
     {
       name: "Backend",
@@ -85,6 +89,7 @@ export const DATA = {
       technologies: ["Laravel","Livewire","Tailwind CSS"],
       links: [{ type: "Website", href: "https://muhbara.com/", icon: <Icons.globe className="size-3" /> }],
       art: "crm",
+      image: muhbaraShot.src,
     },
     {
       title: "SBC IELTS Booking", href: "https://ielts.sbc.edu.sa/", dates: "Team project at Prameg", active: true,
@@ -92,6 +97,7 @@ export const DATA = {
       technologies: ["Dashboard","Booking","Frontend"],
       links: [{ type: "Website", href: "https://ielts.sbc.edu.sa/", icon: <Icons.globe className="size-3" /> }],
       art: "exam",
+      image: ieltsShot.src,
     },
     {
       title: "Lurk Smart Home Platform", dates: "Team project", active: true,
@@ -148,6 +154,7 @@ export const DATA = {
       technologies: ["Tailwind CSS","Frontend"],
       links: [{ type: "Website", href: "https://fluency.live/", icon: <Icons.globe className="size-3" /> }],
       art: "learning",
+      image: fluencyShot.src,
     },
   ],
 } as const;

@@ -26,8 +26,8 @@ export default function ProjectsSection() {
                         <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl">Selected work</h2>
                         <p className="text-muted-foreground md:text-lg/relaxed lg:text-base/relaxed xl:text-lg/relaxed text-balance text-center">
                             Booking, CRM, ERP, e-commerce and smart home projects,
-                            including team and private work. The pictures are
-                            illustrations, not screenshots.
+                            including team and private work. Screenshots show public
+                            sites. Private projects have illustrations.
                         </p>
                     </div>
                 </div>
@@ -47,6 +47,7 @@ export default function ProjectsSection() {
                                 dates={project.dates}
                                 tags={project.technologies}
                                 art={project.art}
+                                image={"image" in project ? project.image : undefined}
                                 links={project.links}
                             />
                         </BlurFade>
