@@ -4,6 +4,7 @@ import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
 import { Docker } from "@/components/ui/svgs/docker";
+import { Postgresql } from "@/components/ui/svgs/postgresql";
 
 export const DATA = {
   name: "Abdulrahman Zaghloul",
@@ -12,26 +13,41 @@ export const DATA = {
   location: "Cairo, Egypt",
   locationLink: "https://www.google.com/maps/place/cairo",
   description:
-    "Full-Stack Developer. I build CRM, ERP, booking and e-commerce applications with Laravel, React and TypeScript.",
+    "Junior Full-Stack Developer, building web applications since March 2024. CRM, ERP, booking and e-commerce with Laravel, React and TypeScript.",
   summary:
     "I turn business workflows into web applications that teams use every day. My work covers admin dashboards, lead management, multi-country storefronts and payment integrations (Tabby, Tamara, Geidea, MyFatoorah). I take a feature through the whole life cycle: requirements, data and interface design, tested increments, deployment and follow-up fixes.",
   avatarUrl: "",
-  skills: [
-    { name: "PHP", icon: null },
-    { name: "Laravel", icon: null },
-    { name: "Livewire", icon: null },
-    { name: "React", icon: ReactLight },
-    { name: "Next.js", icon: NextjsIconDark },
-    { name: "TypeScript", icon: Typescript },
-    { name: "Vue.js", icon: null },
-    { name: "Inertia.js", icon: null },
-    { name: "Tailwind CSS", icon: null },
-    { name: "MySQL", icon: null },
-    { name: "PostgreSQL", icon: null },
-    { name: "Rust", icon: null },
-    { name: "React Native", icon: null },
-    { name: "Redis", icon: null },
-    { name: "Docker", icon: Docker },
+  skillGroups: [
+    {
+      name: "Backend",
+      skills: [
+        { name: "PHP", icon: null },
+        { name: "Laravel", icon: null },
+        { name: "Livewire", icon: null },
+        { name: "Rust", icon: null },
+      ],
+    },
+    {
+      name: "Frontend and mobile",
+      skills: [
+        { name: "React", icon: ReactLight },
+        { name: "Next.js", icon: NextjsIconDark },
+        { name: "TypeScript", icon: Typescript },
+        { name: "Vue.js", icon: null },
+        { name: "Inertia.js", icon: null },
+        { name: "Tailwind CSS", icon: null },
+        { name: "React Native", icon: null },
+      ],
+    },
+    {
+      name: "Data and infrastructure",
+      skills: [
+        { name: "MySQL", icon: null },
+        { name: "PostgreSQL", icon: Postgresql },
+        { name: "Redis", icon: null },
+        { name: "Docker", icon: Docker },
+      ],
+    },
   ],
   navbar: [{ href: "/", icon: HomeIcon, label: "Home" }],
   contact: {
@@ -46,17 +62,17 @@ export const DATA = {
     {
       company: "Prameg", href: "#work", badges: [], location: "Remote", title: "Full-Stack Developer",
       logoUrl: "", start: "July 2025", end: "Present",
-      description: "Frontend and backend work on booking, education services and CRM / e-commerce platforms: administration dashboards, reusable components, APIs, lead workflows and reporting.",
+      description: "Own Muhbara, a multi-country CRM and e-commerce platform, end to end. Lead frontend implementation on SBC IELTS Booking and contribute to its backend, including the admin dashboard.",
     },
     {
       company: "Codify (independent work)", href: "#work", badges: [], location: "Cairo", title: "Full-Stack Developer",
       logoUrl: "", start: "December 2025", end: "Present",
-      description: "Payment integrations, an academy management system, contracting-company ERP features, client websites with private CRM dashboards and a Next.js store frontend.",
+      description: "Tabby installment payments with webhook verification, an academy management system in Arabic and English, and client websites with private CRM dashboards.",
     },
     {
       company: "Techno-media and Freelance", href: "#work", badges: [], location: "Egypt", title: "Frontend Developer",
       logoUrl: "", start: "March 2024", end: "July 2025",
-      description: "Responsive React and Next.js interfaces for company, store and content websites.",
+      description: "Responsive React and Next.js interfaces for company, store and content websites, including a Next.js e-commerce frontend.",
     },
   ],
   education: [
@@ -64,74 +80,74 @@ export const DATA = {
   ],
   projects: [
     {
-      title: "Muhbara", href: "https://muhbara.com/", dates: "Built at Prameg", active: true,
-      description: "Multi-country CRM and e-commerce platform: lead capture, automatic assignment, KPI dashboards and country-specific storefronts.",
+      title: "Muhbara", href: "https://muhbara.com/", dates: "Owned end to end at Prameg", active: true,
+      description: "Multi-country CRM and e-commerce platform: lead capture, automatic assignment, KPI dashboards and six country storefronts.",
       technologies: ["Laravel","Livewire","Tailwind CSS"],
       links: [{ type: "Website", href: "https://muhbara.com/", icon: <Icons.globe className="size-3" /> }],
-      image: "", video: "",
+      art: "crm",
     },
     {
       title: "SBC IELTS Booking", href: "https://ielts.sbc.edu.sa/", dates: "Team project at Prameg", active: true,
       description: "Exam booking platform. I worked on the interface, administration dashboard logic and backend data flow.",
       technologies: ["Dashboard","Booking","Frontend"],
       links: [{ type: "Website", href: "https://ielts.sbc.edu.sa/", icon: <Icons.globe className="size-3" /> }],
-      image: "", video: "",
+      art: "exam",
     },
     {
-      title: "Lurk Smart Home Platform", href: "#contact", dates: "Team project", active: true,
-      description: "Live voice control on iOS and Android, approval step for sensitive actions, local network control, order and shipment tracking.",
+      title: "Lurk Smart Home Platform", dates: "Team project", active: true,
+      description: "Voice control in the iOS and Android app, approval step for sensitive actions, local network control, order and shipment tracking.",
       technologies: ["Rust","React Native","React","PostgreSQL"],
       links: [],
-      image: "", video: "",
+      art: "smartHome",
     },
     {
-      title: "Smart Home Hub Firmware", href: "#contact", dates: "Private project", active: true,
+      title: "Smart Home Hub Firmware", dates: "Private project", active: true,
       description: "Device identity, owner-approved firmware updates, safe mode, pluggable device drivers, fleet cloud with staged rollouts and revocation.",
       technologies: ["C","ESP32","Python"],
       links: [],
-      image: "", video: "",
+      art: "firmware",
     },
     {
-      title: "Contracting ERP", href: "#contact", dates: "Team project, private", active: true,
+      title: "Contracting ERP", dates: "Team project, private", active: true,
       description: "Quotations, purchase orders, projects, accounts, progress claims, company letters and supplier price lists in EGP and USD.",
       technologies: ["Laravel","Inertia.js","React"],
       links: [],
-      image: "", video: "",
+      art: "erp",
     },
     {
-      title: "Commerce and Distributor Platform", href: "#contact", dates: "Private project", active: true,
+      title: "Commerce and Distributor Platform", dates: "Private project", active: true,
       description: "Storefront, product catalogue, inventory, pricing, orders, B2B portals and tracking of the distributor behind each sale.",
-      technologies: ["Laravel","Inertia.js","React"],
+      technologies: ["Laravel","React"],
       links: [],
-      image: "", video: "",
+      art: "commerce",
     },
     {
-      title: "Distribution Business Website", href: "#contact", dates: "Team project, private", active: true,
+      title: "Distribution Business Website", dates: "Team project, private", active: true,
       description: "Arabic and English pages, blog with translation, lead and investor forms, staff roles, marketing analytics and WhatsApp messages.",
       technologies: ["Laravel","React","TypeScript"],
       links: [],
-      image: "", video: "",
+      art: "distributionSite",
     },
     {
-      title: "Academy Management System", href: "#contact", dates: "Private project", active: true,
+      title: "Academy Management System", dates: "Private project", active: true,
       description: "Students, enrollment, expense approvals, payments and financial reports in Arabic and English.",
       technologies: ["Laravel","Livewire","MySQL"],
       links: [],
-      image: "", video: "",
+      art: "academy",
     },
     {
-      title: "Installment Checkout", href: "#contact", dates: "Client work", active: true,
+      title: "Installment Checkout", dates: "Client work", active: true,
       description: "Tabby payments with webhook verification, resumable checkout and follow-up of pending leads.",
       technologies: ["Laravel","Tabby","Webhooks"],
       links: [],
-      image: "", video: "",
+      art: "checkout",
     },
     {
       title: "Fluency", href: "https://fluency.live/", dates: "Team project at Prameg", active: true,
       description: "Responsive, component-based interface for a learning platform.",
       technologies: ["Tailwind CSS","Frontend"],
       links: [{ type: "Website", href: "https://fluency.live/", icon: <Icons.globe className="size-3" /> }],
-      image: "", video: "",
+      art: "learning",
     },
   ],
 } as const;

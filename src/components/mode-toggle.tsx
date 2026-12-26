@@ -10,6 +10,7 @@ export function ModeToggle({ className }: { className?: string }) {
 
   return (
     <Button
+      aria-label="Toggle theme"
       type="button"
       variant="link"
       size="icon"

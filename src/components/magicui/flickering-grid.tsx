@@ -171,6 +171,10 @@ export const FlickeringGrid: React.FC<FlickeringGridProps> = ({
       const newHeight = height || container.clientHeight
       setCanvasSize({ width: newWidth, height: newHeight })
       gridParams = setupCanvas(canvas, newWidth, newHeight)
+      // Resizing clears the canvas, so redraw the still frame.
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        drawGrid(ctx, canvas.width, canvas.height, gridParams.cols, gridParams.rows, gridParams.squares, gridParams.dpr)
+      }
     }
 
     updateCanvasSize()
@@ -210,7 +214,9 @@ export const FlickeringGrid: React.FC<FlickeringGridProps> = ({
 
     intersectionObserver.observe(canvas)
 
-    if (isInView) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      // The still frame is drawn in updateCanvasSize.
+    } else if (isInView) {
       animationFrameId = requestAnimationFrame(animate)
     }
 

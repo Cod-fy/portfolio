@@ -15,8 +15,11 @@ function LogoImage({ src, alt }: { src: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
 
   if (!src || imageError) {
+    const initials = alt.split(/[\s-]+/).filter((word) => /^[A-Z]/i.test(word)).slice(0, 2).map((word) => word[0].toUpperCase()).join("");
     return (
-      <div className="size-8 md:size-10 p-1 border rounded-full shadow ring-2 ring-border bg-muted flex-none" />
+      <div className="size-8 md:size-10 border rounded-full shadow ring-2 ring-border bg-muted flex-none flex items-center justify-center text-xs font-semibold text-muted-foreground" aria-hidden>
+        {alt.startsWith("Codify") ? "C" : initials}
+      </div>
     );
   }
 
@@ -32,7 +35,7 @@ function LogoImage({ src, alt }: { src: string; alt: string }) {
 
 export default function WorkSection() {
   return (
-    <Accordion type="single" collapsible className="w-full grid gap-6">
+    <Accordion type="single" collapsible defaultValue={DATA.work[0].company} className="w-full grid gap-6">
       {DATA.work.map((work) => (
         <AccordionItem
           key={work.company}

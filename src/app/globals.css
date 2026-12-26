@@ -234,3 +234,21 @@
   }
 
 }
+/* Small loops used by the two IoT project illustrations. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .art-wave { transform-box: fill-box; transform-origin: center; animation: art-wave 1.6s ease-in-out infinite; }
+  .art-flow { animation: art-flow 1.6s linear infinite; }
+  .art-pulse { animation: art-pulse 2.4s ease-in-out infinite; }
+}
+@keyframes art-wave { 50% { transform: scaleY(0.45); } }
+@keyframes art-flow { to { stroke-dashoffset: -16; } }
+@keyframes art-pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-blur-fade] { opacity: 1 !important; filter: none !important; transform: none !important; }
+}
+
+@media print {
+  [data-blur-fade] { opacity: 1 !important; filter: none !important; transform: none !important; }
+}

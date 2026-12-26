@@ -44,6 +44,7 @@ const BlurFadeText = ({
           };
           return (
             <motion.span
+        data-blur-fade
               key={i}
               initial="hidden"
               animate="visible"
@@ -67,6 +68,7 @@ const BlurFadeText = ({
   return (
     <div className="flex">
       <motion.span
+        data-blur-fade
         initial="hidden"
         animate="visible"
         variants={combinedVariants}
