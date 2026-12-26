@@ -55,7 +55,7 @@ export const DATA = {
     },
   ],
   education: [
-    { school: "Higher Institute of Engineering and Technology, El Minya", href: "#education", degree: "Bachelor of Engineering", logoUrl: "", start: "2021", end: "2026" },
+    { school: "Higher Institute of Engineering and Technology, El Minya", href: "#education", degree: "Bachelor of Engineering (Graduated)", logoUrl: "", start: "2021", end: "2026" },
   ],
   projects: [
     {
@@ -74,35 +74,35 @@ export const DATA = {
     },
     {
       title: "Lurk Smart Home Platform", href: "#contact", dates: "Team project", active: true,
-      description: "Smart home platform. My work spans the Rust API, the Home Assistant gateway, the React Native app and the web frontend.",
+      description: "Live voice control on iOS and Android, approval step for sensitive actions, local network control, order and shipment tracking.",
       technologies: ["Rust","React Native","React","PostgreSQL"],
       links: [],
       image: "", video: "",
     },
     {
       title: "Smart Home Hub Firmware", href: "#contact", dates: "Private project", active: true,
-      description: "ESP32 hub firmware with device identity, safe updates and drivers, plus a small cloud service for the device fleet.",
+      description: "Device identity, owner-approved firmware updates, safe mode, pluggable device drivers, fleet cloud with staged rollouts and revocation.",
       technologies: ["C","ESP32","Python"],
       links: [],
       image: "", video: "",
     },
     {
       title: "Contracting ERP", href: "#contact", dates: "Team project, private", active: true,
-      description: "Quotations, purchase orders, projects, accounts, progress claims and a supplier price catalogue for a contracting business.",
+      description: "Quotations, purchase orders, projects, accounts, progress claims, company letters and supplier price lists in EGP and USD.",
       technologies: ["Laravel","Inertia.js","React"],
       links: [],
       image: "", video: "",
     },
     {
       title: "Commerce and Distributor Platform", href: "#contact", dates: "Private project", active: true,
-      description: "Storefront, store dashboard, inventory, B2B portals and tracking of which distributor brought each order.",
+      description: "Storefront, product catalogue, inventory, pricing, orders, B2B portals and tracking of the distributor behind each sale.",
       technologies: ["Laravel","Inertia.js","React"],
       links: [],
       image: "", video: "",
     },
     {
       title: "Distribution Business Website", href: "#contact", dates: "Team project, private", active: true,
-      description: "Arabic and English company site with an admin panel for inquiries, orders, payments, partners and WhatsApp messages.",
+      description: "Arabic and English pages, blog with translation, lead and investor forms, staff roles, marketing analytics and WhatsApp messages.",
       technologies: ["Laravel","React","TypeScript"],
       links: [],
       image: "", video: "",
